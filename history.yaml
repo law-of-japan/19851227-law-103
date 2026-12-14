@@ -1,0 +1,52 @@
+schemaVersion: loj-history/v1alpha1
+record:
+  id: 19851227-law-103
+  label: 昭和六十年法律第百三号
+sources:
+- id: src-kanpo-19851227
+  kind: promulgation
+  title: 官報 第17665号 昭和60年12月27日 2頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-19851227-2.jpg SHA-256 553fd9b452d7df7d0d4621646ed60ed73a05f6ba3cbd0b018de0fc1e524986c4
+relations: []
+revisions:
+- id: bfjzaq5s
+  label: 制定
+  origin: enactment
+  effective:
+    state: derived
+    rule: 公布の日から
+    base:
+      state: date
+      value: '1985-12-27'
+      raw: 昭和六十年十二月二十七日
+      precision: day
+      evidence:
+      - source: src-kanpo-19851227
+        locator: 2頁 公布文の日付
+      verification:
+        state: confirmed
+    calc:
+      op: sameDay
+    value: '1985-12-27'
+    raw: この法律は、公布の日から施行する。
+    evidence:
+    - source: src-kanpo-19851227
+      locator: 2頁 附則
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-19851227
+      locator: 2頁 法律第百三号（題名から附則まで）
+    glyphCheck: unverified
+    glyphNotes: versions/bfjzaq5s/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報情報検索サービスで本法の正誤を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）。検索の画面・記録を資料として保存していないので、surveyedとしない。
+  status: active
+coverage:
+  state: unconfirmed
